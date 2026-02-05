@@ -1,0 +1,144 @@
+PS C:\Users\oztur\PycharmProjects\segmentasyon> & C:/Users/oztur/PycharmProjects/segmentasyon/.venv/Scripts/Activate.ps1
+& : File C:\Users\oztur\PycharmProjects\segmentasyon\.venv\Scripts\Activate.ps1 cannot be loaded. The file 
+C:\Users\oztur\PycharmProjects\segmentasyon\.venv\Scripts\Activate.ps1 is not digitally signed. You cannot run this script on the current system. For more 
+information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ & C:/Users/oztur/PycharmProjects/segmentasyon/.venv/Scripts/Activate. ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS C:\Users\oztur\PycharmProjects\segmentasyon> & C:/Users/oztur/PycharmProjects/segmentasyon/.venv/Scripts/python.exe c:/Users/oztur/PycharmProjects/segmentasyon/main.py
+Training UNet
+UNet Epoch 1: loss=0.7442 dice=0.3246
+UNet Epoch 2: loss=0.7048 dice=0.4979
+UNet Epoch 3: loss=0.6960 dice=0.4753
+UNet Epoch 4: loss=0.6946 dice=0.4894
+UNet Epoch 5: loss=0.6941 dice=0.4902
+UNet Epoch 6: loss=0.6939 dice=0.4876
+UNet Epoch 7: loss=0.6937 dice=0.4952
+UNet Epoch 8: loss=0.6936 dice=0.4992
+UNet Epoch 9: loss=0.6936 dice=0.5012
+UNet Epoch 10: loss=0.6935 dice=0.4945
+UNet Epoch 11: loss=0.6935 dice=0.4933
+UNet Epoch 12: loss=0.6934 dice=0.5109
+UNet Epoch 13: loss=0.6934 dice=0.4979
+UNet Epoch 14: loss=0.6934 dice=0.4866
+UNet Epoch 15: loss=0.6934 dice=0.4984
+UNet Epoch 16: loss=0.6933 dice=0.5018
+UNet Epoch 17: loss=0.6933 dice=0.5005
+UNet Epoch 18: loss=0.6933 dice=0.4944
+UNet Epoch 19: loss=0.6933 dice=0.5136
+UNet Epoch 20: loss=0.6933 dice=0.5054
+Training SegNet
+SegNet Epoch 1: loss=1.1472 dice=0.3346
+SegNet Epoch 2: loss=0.9005 dice=0.5634
+SegNet Epoch 3: loss=0.8526 dice=0.5891
+SegNet Epoch 4: loss=0.8035 dice=0.6248
+SegNet Epoch 5: loss=0.7881 dice=0.4115
+SegNet Epoch 6: loss=0.7729 dice=0.6137
+SegNet Epoch 7: loss=0.7565 dice=0.4301
+SegNet Epoch 8: loss=0.7520 dice=0.5120
+SegNet Epoch 9: loss=0.7445 dice=0.3302
+SegNet Epoch 10: loss=0.7371 dice=0.6053
+SegNet Epoch 11: loss=0.7224 dice=0.3744
+SegNet Epoch 12: loss=0.7240 dice=0.2978
+SegNet Epoch 13: loss=0.7203 dice=0.5788
+SegNet Epoch 14: loss=0.7216 dice=0.5566
+SegNet Epoch 15: loss=0.7167 dice=0.5725
+SegNet Epoch 16: loss=0.7119 dice=0.4609
+SegNet Epoch 17: loss=0.7121 dice=0.3237
+SegNet Epoch 18: loss=0.7118 dice=0.1263
+SegNet Epoch 19: loss=0.7102 dice=0.3520
+SegNet Epoch 20: loss=0.7102 dice=0.5681
+Training AttentionUNet
+AttentionUNet Epoch 1: loss=0.7210 dice=0.5071
+AttentionUNet Epoch 2: loss=0.6968 dice=0.5074
+AttentionUNet Epoch 3: loss=0.6944 dice=0.5340
+AttentionUNet Epoch 4: loss=0.6941 dice=0.5299
+AttentionUNet Epoch 5: loss=0.6938 dice=0.5256
+AttentionUNet Epoch 6: loss=0.6936 dice=0.5067
+AttentionUNet Epoch 7: loss=0.6935 dice=0.5070
+AttentionUNet Epoch 8: loss=0.6935 dice=0.5009
+AttentionUNet Epoch 9: loss=0.6934 dice=0.4971
+AttentionUNet Epoch 10: loss=0.6934 dice=0.4886
+AttentionUNet Epoch 11: loss=0.6934 dice=0.4922
+AttentionUNet Epoch 12: loss=0.6933 dice=0.5004
+AttentionUNet Epoch 13: loss=0.6933 dice=0.4980
+AttentionUNet Epoch 14: loss=0.6933 dice=0.5037
+AttentionUNet Epoch 15: loss=0.6933 dice=0.5034
+AttentionUNet Epoch 16: loss=0.6933 dice=0.5029
+AttentionUNet Epoch 17: loss=0.6933 dice=0.5142
+AttentionUNet Epoch 18: loss=0.6933 dice=0.4839
+AttentionUNet Epoch 19: loss=0.6933 dice=0.4787
+AttentionUNet Epoch 20: loss=0.6933 dice=0.5002
+Training DeepLabV3+
+DeepLabV3+ Epoch 1: loss=0.6983 dice=0.1481
+DeepLabV3+ Epoch 2: loss=0.6957 dice=0.4738
+DeepLabV3+ Epoch 3: loss=0.6951 dice=0.4395
+DeepLabV3+ Epoch 4: loss=0.6948 dice=0.5337
+DeepLabV3+ Epoch 5: loss=0.6946 dice=0.5134
+DeepLabV3+ Epoch 6: loss=0.6942 dice=0.4751
+DeepLabV3+ Epoch 7: loss=0.6941 dice=0.4901
+DeepLabV3+ Epoch 8: loss=0.6938 dice=0.5031
+DeepLabV3+ Epoch 9: loss=0.6937 dice=0.5200
+DeepLabV3+ Epoch 10: loss=0.6936 dice=0.4999
+DeepLabV3+ Epoch 11: loss=0.6935 dice=0.5212
+DeepLabV3+ Epoch 12: loss=0.6934 dice=0.4934
+DeepLabV3+ Epoch 13: loss=0.6934 dice=0.5336
+DeepLabV3+ Epoch 14: loss=0.6933 dice=0.4429
+DeepLabV3+ Epoch 15: loss=0.6933 dice=0.4528
+DeepLabV3+ Epoch 16: loss=0.6933 dice=0.4441
+DeepLabV3+ Epoch 17: loss=0.6933 dice=0.4935
+DeepLabV3+ Epoch 18: loss=0.6933 dice=0.4618
+DeepLabV3+ Epoch 19: loss=0.6932 dice=0.4829
+DeepLabV3+ Epoch 20: loss=0.6932 dice=0.4233
+Training PSPNet
+PSPNet Epoch 1: loss=0.7591 dice=0.6304
+PSPNet Epoch 2: loss=0.7380 dice=0.5812
+PSPNet Epoch 3: loss=0.7315 dice=0.5740
+PSPNet Epoch 4: loss=0.7281 dice=0.4373
+PSPNet Epoch 5: loss=0.7252 dice=0.4700
+PSPNet Epoch 6: loss=0.7207 dice=0.4977
+PSPNet Epoch 7: loss=0.7200 dice=0.5453
+PSPNet Epoch 8: loss=0.7172 dice=0.5133
+PSPNet Epoch 9: loss=0.7162 dice=0.4468
+PSPNet Epoch 10: loss=0.7148 dice=0.4483
+PSPNet Epoch 11: loss=0.7133 dice=0.5122
+PSPNet Epoch 12: loss=0.7132 dice=0.5332
+PSPNet Epoch 13: loss=0.7098 dice=0.5367
+PSPNet Epoch 14: loss=0.7089 dice=0.5189
+PSPNet Epoch 15: loss=0.7084 dice=0.4410
+PSPNet Epoch 16: loss=0.7082 dice=0.5542
+PSPNet Epoch 17: loss=0.7064 dice=0.4770
+PSPNet Epoch 18: loss=0.7057 dice=0.5127
+PSPNet Epoch 19: loss=0.7046 dice=0.5581
+PSPNet Epoch 20: loss=0.7048 dice=0.5169
+Training FCN
+FCN Epoch 1: loss=1.1049 dice=0.4946
+FCN Epoch 2: loss=0.8859 dice=0.4892
+FCN Epoch 3: loss=0.8386 dice=0.0830
+FCN Epoch 4: loss=0.7757 dice=0.5749
+FCN Epoch 5: loss=0.7488 dice=0.5200
+FCN Epoch 6: loss=0.7461 dice=0.2964
+FCN Epoch 7: loss=0.7352 dice=0.4394
+FCN Epoch 8: loss=0.7242 dice=0.5862
+FCN Epoch 9: loss=0.7231 dice=0.4582
+FCN Epoch 10: loss=0.7192 dice=0.4968
+FCN Epoch 11: loss=0.7201 dice=0.5856
+FCN Epoch 12: loss=0.7171 dice=0.6064
+FCN Epoch 13: loss=0.7131 dice=0.5966
+FCN Epoch 14: loss=0.7148 dice=0.5945
+FCN Epoch 15: loss=0.7101 dice=0.5290
+FCN Epoch 16: loss=0.7083 dice=0.6001
+FCN Epoch 17: loss=0.7083 dice=0.5507
+FCN Epoch 18: loss=0.7056 dice=0.4830
+FCN Epoch 19: loss=0.7075 dice=0.2750
+FCN Epoch 20: loss=0.7035 dice=0.4292
+           Model      Dice
+0           UNet  0.505439
+1         SegNet  0.568087
+2  AttentionUNet  0.500207
+3     DeepLabV3+  0.423328
+4         PSPNet  0.516879
+5            FCN  0.429175
+PS C:\Users\oztur\PycharmProjects\segmentasyon> 
